@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Сабақ жоспары</title>
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">Stem.Nurlybek</div>
+    <nav class="nav">
+      <a href="../index.html">Басты бет</a>
+      <a href="sabak-jospary.html">Сабақ жоспары</a>
+      <a href="testter.html">Тесттер</a>
+      <a href="quraldar.html">Қосымша құралдар</a>
+    </nav>
+  </header>
+
+  <section class="hero" style="padding: 80px 20px;">
+    <div class="hero-text">
+      <h1>Сабақ жоспары</h1>
+      <p>Бұл бөлімде ҚМЖ, КТЖ және элективті курс материалдары орналасады.</p>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="card">
+      <h2>ҚМЖ</h2>
+      <p>Қысқа мерзімді жоспарлар</p>
+      <a href="qmj.html">Өту</a>
+    </div>
+
+    <div class="card">
+      <h2>КТЖ</h2>
+      <p>Күнтізбелік-тақырыптық жоспарлар</p>
+      <a href="ktj.html">Өту</a>
+    </div>
+
+    <div class="card">
+      <h2>Элективті курс</h2>
+      <p>Элективті курсқа арналған материалдар</p>
+      <a href="elective.html">Өту</a>
+    </div>
+  </section>
+
+</body>
+</html>
